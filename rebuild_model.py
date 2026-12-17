@@ -1,11 +1,4 @@
-"""Rebuild the model file for this computer.
 
-A model file saved with one version of numpy / scikit-learn sometimes cannot be opened with another.
-This script first checks whether models/best_model.pkl opens here. If it does, nothing is done.
-If it does not, the same model is trained again from the raw data, with the same steps and the
-same random seed as notebook Sections 5, 8, 9, 10, 12 and 13, and saved as models/best_model_local.pkl.
-The original file is never changed.
-"""
 import json
 from pathlib import Path
 

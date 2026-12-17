@@ -1,9 +1,4 @@
-"""Model helper for the diabetes self-check app.
 
-Loads the model saved by 01_Diabetes_Screening_Main_v2.ipynb and turns the
-21 survey answers into a result and a short explanation.
-Nothing in this file saves or logs the answers.
-"""
 import json
 from pathlib import Path
 

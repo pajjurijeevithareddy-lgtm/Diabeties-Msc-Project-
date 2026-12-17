@@ -1,11 +1,4 @@
-"""Tests for the diabetes self-check app.
 
-Run with:   python test_app.py
-Test 1 - the app's model code on the full unseen test set (must match the notebook).
-Test 2 - the real app screen, filled in automatically with unseen test rows.
-Test 3 - hand-made example people, including extreme answers.
-Results are saved in results/app_test_*.csv
-"""
 import json
 import warnings
 from pathlib import Path
