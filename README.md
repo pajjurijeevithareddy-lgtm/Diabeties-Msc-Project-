@@ -7,7 +7,7 @@ a fairness audit, model explanations, and a small web app.
 > **This is not a medical tool.** It is a student research project. It cannot diagnose diabetes.
 > Only a blood test can do that.
 
-**Live app:** _add the Streamlit link here after deploying_
+**Live app:** https://msc-project.streamlit.app/
 
 ![The app showing a higher-risk result](app_screenshots/05_result_higher_risk.png)
 
