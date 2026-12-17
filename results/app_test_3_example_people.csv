@@ -1,0 +1,6 @@
+Example person,Result on screen,Score on screen,Under-40 warning shown
+"Healthy woman, 30-34, BMI 23",Lower risk,0.014,True
+"Man, 50-54, BMI 29, high blood pressure, good health",Higher risk,0.472,False
+"Woman, 65-69, BMI 36, high BP and cholesterol, fair health",Higher risk,0.892,False
+Lowest possible answers (every option at its first value),Lower risk,0.042,True
+Highest possible answers (every option at its last value),Higher risk,0.731,False

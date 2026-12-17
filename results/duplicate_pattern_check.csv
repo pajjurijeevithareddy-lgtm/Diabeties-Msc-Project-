@@ -1,0 +1,4 @@
+,Test rows,Diabetes rate %,ROC-AUC,Recall(1),Precision(1)
+All test rows,50736.0,13.9,0.826,0.831,0.289
+Answers also seen in training/validation,6839.0,5.3,0.829,0.497,0.211
+Answers never seen before,43897.0,15.3,0.817,0.849,0.293

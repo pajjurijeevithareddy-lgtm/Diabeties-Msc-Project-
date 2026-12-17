@@ -1,0 +1,6 @@
+Education,People,Diabetes cases,Accuracy,Recall,False positive rate,Selection rate
+Grade 8 or below,827,228,0.497,0.9518,0.6761,0.7521
+Grades 9-11,1890,466,0.5323,0.897,0.5871,0.6635
+HS graduate,12508,2241,0.6162,0.8724,0.4397,0.5172
+Some college,14048,2103,0.6705,0.8369,0.3588,0.4304
+College graduate,21463,2031,0.7717,0.7494,0.226,0.2755

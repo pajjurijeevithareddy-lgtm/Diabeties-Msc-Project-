@@ -1,0 +1,23 @@
+Feature,Description,Role
+Diabetes_binary,"0 = no diabetes, 1 = prediabetes or diabetes",Target
+HighBP,Ever told blood pressure is high,Binary
+HighChol,Ever told cholesterol is high,Binary
+CholCheck,Cholesterol check in the last 5 years,Binary
+BMI,Body Mass Index,Number
+Smoker,Smoked at least 100 cigarettes in life,Binary
+Stroke,Ever told you had a stroke,Binary
+HeartDiseaseorAttack,Coronary heart disease or heart attack,Binary
+PhysActivity,Physical activity in the past 30 days (not job),Binary
+Fruits,Eats fruit at least once a day,Binary
+Veggies,Eats vegetables at least once a day,Binary
+HvyAlcoholConsump,Heavy drinker,Binary
+AnyHealthcare,Has any health care coverage,Binary
+NoDocbcCost,Could not see a doctor because of cost (past year),Binary
+GenHlth,"General health, 1 = excellent ... 5 = poor",Ordered scale
+MentHlth,Days mental health was not good (0-30),Count
+PhysHlth,Days physical health was not good (0-30),Count
+DiffWalk,Serious difficulty walking or climbing stairs,Binary
+Sex,"0 = female, 1 = male",Fairness attribute
+Age,Age band 1-13 (1 = 18-24 ... 13 = 80+),Fairness attribute
+Education,Education level 1-6 (1 = never attended ... 6 = college graduate),Fairness attribute
+Income,Income band 1-8 (1 = under $10k ... 8 = $75k or more),Fairness attribute

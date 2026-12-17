@@ -1,0 +1,39 @@
+{
+  "final_model": "GradientBoosting (baseline)",
+  "threshold": 0.45,
+  "data_source": "UCI copy (dataset 891)",
+  "rows_train_val_test": [
+    152208,
+    50736,
+    50736
+  ],
+  "validation_roc_auc": 0.8287920641235398,
+  "test_accuracy": 0.6919347209082308,
+  "test_precision": 0.2891898547155873,
+  "test_recall": 0.8306691186872259,
+  "test_f1": 0.4290202381822167,
+  "test_f2": 0.6043514954406044,
+  "test_roc_auc": 0.8263059264711377,
+  "test_brier": 0.1756039401299408,
+  "confusion_matrix_test": {
+    "tn": 29234,
+    "fp": 14433,
+    "fn": 1197,
+    "tp": 5872
+  },
+  "fairness_dp_sex": 0.07322612724205835,
+  "fairness_dp_age": 0.6733145234468162,
+  "fairness_dp_income": 0.47119642260976097,
+  "fairness_dp_education": 0.4765721228529669,
+  "fairness_eo_sex": 0.0681865110289735,
+  "fairness_eo_age": 0.8223391339538648,
+  "fairness_eo_income": 0.42796067217341205,
+  "fairness_eo_education": 0.4501079402957172,
+  "shap_top5": [
+    "GenHlth",
+    "BMI_x_Age",
+    "HighBP",
+    "HighChol",
+    "BMI"
+  ]
+}

@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Model copy rebuilt for one computer (made by rebuild_model.py, different on every machine)
+models/best_model_local.pkl
+
+# Duplicate of the notebook under its old name
+01_Diabetes_Screening_Main_v2.ipynb
+
+# Rebuilt by the notebook when it runs
+data/processed/

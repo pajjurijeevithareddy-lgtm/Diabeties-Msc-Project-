@@ -1,0 +1,5 @@
+Attribute,Demographic parity diff,Equalized odds diff,Recall gap,False positive rate gap
+Sex,0.0732,0.0682,0.0221,0.0682
+Age,0.6733,0.8223,0.8223,0.6157
+Income,0.4712,0.428,0.239,0.428
+Education,0.4766,0.4501,0.2024,0.4501
