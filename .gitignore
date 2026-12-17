@@ -10,3 +10,9 @@ models/best_model_local.pkl
 
 # Rebuilt by the notebook when it runs
 data/processed/
+
+# Local helper files that are not part of the published project
+run_app.bat
+test_app.py
+risk_model.py
+rebuild_model.py

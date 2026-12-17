@@ -16,15 +16,11 @@ a fairness audit, model explanations, and a small web app.
 ```
 ├── 01_Diabetes_Project_Notebook.ipynb   # the whole analysis, already run, with observations
 ├── app.py                               # the Streamlit web app
-├── risk_model.py                        # loads the model, works out the result and the explanation
-├── rebuild_model.py                     # trains the same model again if the saved file will not open
-├── test_app.py                          # tests for the app
-├── run_app.bat                          # Windows: double-click to start the app
 ├── requirements.txt                     # Python packages
 ├── data/raw/cdc_diabetes.csv            # the dataset
 ├── models/best_model.pkl                # the saved final model
 ├── figures/                             # 23 plots from the notebook
-├── results/                             # result tables (CSV / JSON) and app test results
+├── results/                             # result tables (CSV / JSON), including the app test results
 └── app_screenshots/                     # screenshots of the running app
 ```
 
@@ -93,7 +89,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open http://localhost:8501. On Windows you can double-click `run_app.bat` instead.
+Then open http://localhost:8501.
 
 The saved model was made with scikit-learn 1.9.1. If your computer has a different version and the file
 will not open, the app trains the same model again automatically (about one minute, the first time only).
@@ -109,13 +105,10 @@ jupyter notebook 01_Diabetes_Project_Notebook.ipynb
 
 Run the cells from top to bottom. A full run takes about 14 minutes on a 2-core CPU. No GPU is needed.
 
-## Run the tests
+## How the app was tested
 
-```bash
-python test_app.py
-```
-
-The tests check the app on the full unseen test set, on the real app screen, and on hand-made examples.
+The app was checked on the full unseen test set, on the real app screen with 30 unseen people, and on
+hand-made examples. The results are in `results/app_test_*.csv` and `results/app_test_log.txt`.
 
 ## Libraries used for the saved results
 

@@ -15,12 +15,12 @@ from sklearn.metrics import confusion_matrix, roc_auc_score
 from sklearn.model_selection import train_test_split
 from streamlit.testing.v1 import AppTest
 
-import risk_model
+import app
 
 warnings.filterwarnings("ignore")
 FOLDER = Path(__file__).parent
 RESULTS = FOLDER / "results"
-art = risk_model.load_artefacts()
+art = app.load_artefacts()
 
 RADIO_KEYS = ["HighBP", "HighChol", "CholCheck", "Smoker", "Stroke", "HeartDiseaseorAttack", "PhysActivity",
               "Fruits", "Veggies", "HvyAlcoholConsump", "AnyHealthcare", "NoDocbcCost", "DiffWalk"]
@@ -64,7 +64,7 @@ def fill_and_submit(person):
 # ---------------------------------------------------------------- Test 1
 print("TEST 1 - model code on the full unseen test set")
 test = unseen_test_rows()
-score, flag = risk_model.predict(test, art)
+score, flag = app.predict(test, art)
 tn, fp, fn, tp = confusion_matrix(test["Diabetes_binary"], flag).ravel()
 auc = roc_auc_score(test["Diabetes_binary"], score)
 expected = json.load(open(RESULTS / "final_summary.json"))["confusion_matrix_test"]
@@ -80,7 +80,7 @@ print("  PASS")
 # ---------------------------------------------------------------- Test 2
 print("TEST 2 - the real app screen with 30 unseen test rows")
 sample = test.sample(30, random_state=1)
-direct_score, direct_flag = risk_model.predict(sample, art)
+direct_score, direct_flag = app.predict(sample, art)
 rows = []
 for (row_id, person), s, f in zip(sample.iterrows(), direct_score, direct_flag):
     result, screen_score, warned = fill_and_submit(person)
